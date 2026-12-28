@@ -1,0 +1,26 @@
+{
+  "name": "tinsel-photobooth",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "bundle": "esbuild src/native.js --bundle --outfile=www/native.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor-community/media": "^9.1.0",
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/core": "^8.7.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.2",
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/dm-sans": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@fontsource/pacifico": "^6.0.1",
+    "@fontsource/playfair-display": "^6.0.1",
+    "esbuild": "^0.28.2"
+  }
+}
